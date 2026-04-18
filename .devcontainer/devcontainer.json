@@ -1,0 +1,12 @@
+{
+  "name": "ai-orc-template",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {
+      "installZsh": false,
+      "installOhMyZsh": false,
+      "upgradePackages": false,
+      "packages": "git,python3,nodejs,curl,jq"
+    }
+  }
+}
