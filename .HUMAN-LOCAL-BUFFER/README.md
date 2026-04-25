@@ -1,0 +1,1 @@
+This directory is excluded from all agent reasoning. See AGENTS.md.
